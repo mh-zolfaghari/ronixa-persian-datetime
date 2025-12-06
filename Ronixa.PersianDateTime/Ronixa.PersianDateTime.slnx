@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitignore" />
+    <File Path="LICENSE" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="Ronixa.PersianDateTime.Core/Ronixa.PersianDateTime.Core.csproj" />
+  </Folder>
+</Solution>

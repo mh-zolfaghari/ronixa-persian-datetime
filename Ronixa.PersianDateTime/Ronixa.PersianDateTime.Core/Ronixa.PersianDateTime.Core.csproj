@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <PropertyGroup>
+  	<GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+  	<PackageId>Ronixa.PersianDateTime</PackageId>
+  	<Version>1.0.0</Version>
+  	<Authors>Mohammad Hossein Zolfaghari</Authors>
+  	<Company>Ronixa</Company>
+  	<Description>A lightweight and modern Jalali (Persian) date library for .NET. This package provides simple and reliable utilities for converting, formatting, and working with Jalali dates alongside the built-in .NET DateTime types. Designed for developers who need accurate Persian calendar support without extra complexity.</Description>
+  	<PackageTags>datetime;utility</PackageTags>
+  	<RepositoryUrl>https://github.com/mh-zolfaghari/ronixa-persian-datetime</RepositoryUrl>
+  	<PackageLicenseExpression>MIT</PackageLicenseExpression>
+  	<PackageProjectUrl>https://github.com/mh-zolfaghari/ronixa-persian-datetime</PackageProjectUrl>
+  </PropertyGroup>
+
+</Project>
